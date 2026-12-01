@@ -3,7 +3,7 @@ import {smartFormHtml,readSmartInputs,validateSmartInfo,smartInfoLines} from './
 import {CONFIG} from './config.js';
 import {initDb,getProducts,getCategories,getSettings} from './db.js';
 import {language,initLanguage,t} from './i18n.js';
-import {esc,visualOf,artStyle,artHTML,initModals,toast,cleanPhone,whatsappUrl} from './shared.js?v=7';
+import {esc,visualOf,artStyle,artHTML,productImageHTML,initModals,toast,cleanPhone,whatsappUrl} from './shared.js?v=8';
 import {createCart,hasVariants,variantsOf,isServiceProduct,priceOf,oldPriceOf,priceText,money,monthLabel,nameOf,productPageUrl} from './shop-cart.js?v=15';
 const $=id=>document.getElementById(id);
 let products=[],categories=[],settings={},current=null,selectedMonths=null,selectedKind=null,qty=1;
@@ -129,7 +129,7 @@ function render(){
   $('productState').hidden=true;$('detailShell').hidden=false;$('longSection').hidden=false;
   $('detailCategory').textContent=categoryName(current);$('imageCategory').textContent=categoryName(current);
   $('detailName').textContent=nameOf(current);$('detailShort').textContent='';
-  $('detailMedia').innerHTML=current.image_url?`<img class="didg-real-product-image" src="${esc(current.image_url)}" alt="${esc(nameOf(current))}"/>`:`<div class="didg-product-art" style="${artStyle(current)}">${artHTML(current,false)}</div>`;
+  $('detailMedia').innerHTML=current.image_url?productImageHTML(current,"didg-real-product-image",nameOf(current)):`<div class="didg-product-art" style="${artStyle(current)}">${artHTML(current,false)}</div>`;
   $('detailNote').textContent=txt('note');$('qtyLabel').textContent=txt('quantity');
   $('addToCartText').textContent=txt('add');$('orderWhatsAppText').textContent=txt('directWhatsApp');$('totalLabel').textContent=txt('total');
   $('durationPicker').hidden=!hasVariants(current);$('durationHeading').textContent=txt('duration');$('durationHint').textContent=txt('hint');
@@ -155,7 +155,7 @@ function render(){
   $('relatedHeading').textContent=txt('related');$('moreProducts').textContent=txt('browse');
   const related=products.filter(p=>p.is_active!==false&&p.id!==current.id&&p.category_id===current.category_id).slice(0,4);
   $('relatedSection').hidden=related.length===0;
-  $('relatedGrid').innerHTML=related.map(p=>`<a class="didg-related-card" href="${esc(productPageUrl(p.id))}" style="${artStyle(p)}"><div class="didg-related-picture">${p.image_url?`<img src="${esc(p.image_url)}" alt="" loading="lazy"/>`:`<span>${uiIcon(p.visual==='games'?'gamepad':p.visual==='ai'?'cpu':p.visual==='social'?'users':'package')}</span>`}</div><b>${esc(nameOf(p))}</b><small>${esc(priceText(p))}</small></a>`).join('');
+  $('relatedGrid').innerHTML=related.map(p=>`<a class="didg-related-card" href="${esc(productPageUrl(p.id))}" style="${artStyle(p)}"><div class="didg-related-picture">${p.image_url?productImageHTML(p,"",nameOf(p)):`<span>${uiIcon(p.visual==='games'?'gamepad':p.visual==='ai'?'cpu':p.visual==='social'?'users':'package')}</span>`}</div><b>${esc(nameOf(p))}</b><small>${esc(priceText(p))}</small></a>`).join('');
 }
 async function init(){
   initModals();initLanguage();hydrateIcons();
