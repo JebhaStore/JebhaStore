@@ -14,3 +14,12 @@ body .sidebar-brand .didg-control-center-label {display:block;font:700 9px Arial
 @media(max-width:410px){body .site-header .brand > img.didg-full-logo{width:148px !important;height:42px !important;}}
 
 body .sidebar-brand > div > img.didg-full-logo {display:block !important; width:190px !important; height:62px !important; object-fit:contain !important; transform:none !important; mix-blend-mode:normal !important; max-width:100% !important;}
+
+/* JEBHA header: retain the compact emblem, blend its black matte into the header, and add a readable wordmark. */
+body .site-header .brand, body .site-header a.brand {gap:10px!important;align-items:center!important;}
+body .site-header .brand > img.didg-full-logo {width:76px!important;height:55px!important;object-position:center!important;mix-blend-mode:screen!important;}
+body .site-header .jebha-brand-name {display:block;font-family:Inter,Arial,sans-serif;font-size:22px;font-weight:900;letter-spacing:-.8px;color:#fff;white-space:nowrap;line-height:1;}
+body .site-header .jebha-brand-name b {font-weight:900;color:#ff2545;}
+body .site-footer .footer-brand > img.didg-full-logo,body .auth-brand img.didg-full-logo,body .sidebar-brand img.didg-full-logo {mix-blend-mode:screen!important;}
+@media(max-width:760px){body .site-header .brand > img.didg-full-logo{width:54px!important;height:43px!important;}body .site-header .brand{gap:6px!important;}body .site-header .jebha-brand-name{font-size:16px;letter-spacing:-.5px;}}
+@media(max-width:410px){body .site-header .brand > img.didg-full-logo{width:43px!important;height:37px!important;}body .site-header .jebha-brand-name{font-size:13px;}}
