@@ -1,10 +1,10 @@
 import {uiIcon,hydrateIcons} from './icons.js';
-import {smartFormHtml,readSmartInputs,validateSmartInfo,smartInfoLines} from './smart-order.js?v=1';
-import {CONFIG} from './config.js?v=jebha1';
-import {initDb,getProducts,getCategories,getSettings} from './db.js?v=jebha1';
-import {language,initLanguage,t} from './i18n.js?v=jebha1';
-import {esc,visualOf,artStyle,artHTML,productImageHTML,initModals,toast,cleanPhone,whatsappUrl} from './shared.js?v=8';
-import {createCart,hasVariants,variantsOf,isServiceProduct,priceOf,oldPriceOf,priceText,money,monthLabel,nameOf,productPageUrl} from './shop-cart.js?v=15';
+import {smartFormHtml,readSmartInputs,validateSmartInfo,smartInfoLines} from './smart-order.js?v=jebha2';
+import {CONFIG} from './config.js?v=jebha2';
+import {initDb,getProducts,getCategories,getSettings} from './db.js?v=jebha2';
+import {language,initLanguage,t} from './i18n.js?v=jebha2';
+import {esc,visualOf,artStyle,artHTML,productImageHTML,initModals,toast,cleanPhone,whatsappUrl} from './shared.js?v=jebha2';
+import {createCart,hasVariants,variantsOf,isServiceProduct,priceOf,oldPriceOf,priceText,money,monthLabel,nameOf,productPageUrl} from './shop-cart.js?v=jebha2';
 const $=id=>document.getElementById(id);
 let products=[],categories=[],settings={},current=null,selectedMonths=null,selectedKind=null,qty=1;
 const cartWidget=createCart({getProducts:()=>products,getSettings:()=>settings});

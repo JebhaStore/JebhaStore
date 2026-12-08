@@ -8,7 +8,7 @@ export const VISUALS = {
   games:{symbol:'✣',tag:'GAMING',accent:'#9afd44',weak:'rgba(137,242,30,.21)'},
   ai:{symbol:'✦',tag:'AI TOOLS',accent:'#6df4db',weak:'rgba(65,235,197,.18)'},
   social:{symbol:'↗',tag:'SOCIAL',accent:'#ffae4b',weak:'rgba(240,155,34,.2)'},
-  generic:{symbol:'D',tag:'DIGITAL',accent:'#9dff39',weak:'rgba(130,246,39,.22)'}
+  generic:{symbol:'D',tag:'DIGITAL',accent:'#ff3959',weak:'rgba(246,39,72,.22)'}
 };
 export const el=(sel,root=document)=>root.querySelector(sel);
 export const all=(sel,root=document)=>[...root.querySelectorAll(sel)];

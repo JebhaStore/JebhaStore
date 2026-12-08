@@ -1,10 +1,10 @@
 import {uiIcon} from './icons.js';
-import {smartFormHtml,validateSmartInfo,smartInfoLines,getCartOrderDetails,saveCartOrderDetails,clearCartOrderDetails} from './smart-order.js?v=1';
-/* DidgStore — shared cart with independent product duration selections.
+import {smartFormHtml,validateSmartInfo,smartInfoLines,getCartOrderDetails,saveCartOrderDetails,clearCartOrderDetails} from './smart-order.js?v=jebha2';
+/* JEBHA STORE — shared cart with independent product duration selections.
    Local browser cart only; no hidden tracking, payment, or direct order writing. */
-import {language,t} from './i18n.js';
-import {CONFIG} from './config.js';
-import {esc,toast,visualOf,cleanPhone,whatsappUrl,openModal} from './shared.js?v=7';
+import {language,t} from './i18n.js?v=jebha2';
+import {CONFIG} from './config.js?v=jebha2';
+import {esc,toast,visualOf,cleanPhone,whatsappUrl,openModal} from './shared.js?v=jebha2';
 const CART_KEY='didgstore-cart-v1';
 const positiveNumber=value=>Number.isFinite(Number(value))&&Number(value)>=0?Number(value):0;
 const SOCIAL_KIND_CODE={followers:1,likes:2,views:3,subscribers:4};

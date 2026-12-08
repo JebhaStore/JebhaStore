@@ -1,10 +1,10 @@
 import {uiIcon,hydrateIcons} from './icons.js';
-import {mountCustomerReviews} from './reviews-ui.js?v=6';
-import {CONFIG} from './config.js?v=jebha1';
-import {initDb,getProducts,getCategories,getSettings,isLive} from './db.js?v=jebha1';
-import {el,all,esc,visualOf,artStyle,artHTML,toast,initModals,openModal,whatsappUrl} from './shared.js?v=8';
-import {language,t,initLanguage} from './i18n.js?v=jebha1';
-import {createCart,hasVariants,isServiceProduct,priceOf,oldPriceOf,priceText,productPageUrl,monthLabel,variantsOf} from './shop-cart.js?v=15';
+import {mountCustomerReviews} from './reviews-ui.js?v=jebha2';
+import {CONFIG} from './config.js?v=jebha2';
+import {initDb,getProducts,getCategories,getSettings,isLive} from './db.js?v=jebha2';
+import {el,all,esc,visualOf,artStyle,artHTML,toast,initModals,openModal,whatsappUrl} from './shared.js?v=jebha2';
+import {language,t,initLanguage} from './i18n.js?v=jebha2';
+import {createCart,hasVariants,isServiceProduct,priceOf,oldPriceOf,priceText,productPageUrl,monthLabel,variantsOf} from './shop-cart.js?v=jebha2';
 
 let products=[],categories=[],settings={},activeCat='all',visible=8;
 const cartWidget=createCart({getProducts:()=>products,getSettings:()=>settings});
