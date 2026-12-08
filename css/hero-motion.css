@@ -5,7 +5,7 @@
 .pro-v2 .scene-left{transform:translateZ(0)}
 .pro-v2 .scene-left::after{
   content:"";position:absolute;inset:10% 0 3% 8%;pointer-events:none;
-  background:linear-gradient(108deg,transparent 30%,rgba(255,105,129,0.026) 48%,transparent 61%);
+  background:linear-gradient(108deg,transparent 30%,rgba(160,255,105,.08) 48%,transparent 61%);
   background-size:230% 100%;mix-blend-mode:screen;
   animation:didg-laptop-sweep 10s ease-in-out infinite;
 }
@@ -35,26 +35,26 @@
 .pro-v2 .pro-product-stage .float-ai{left:57%;top:61%;width:29%;height:29%;z-index:4}
 .pro-v2 .pro-product-stage .product-stage-glow{
   position:absolute;left:10%;right:4%;bottom:5%;height:42%;border-radius:50%;
-  background:radial-gradient(ellipse,rgba(238,19,54,0.106) 0%,rgba(60,60,60,0.16) 40%,transparent 72%);
+  background:radial-gradient(ellipse,rgba(56,238,19,.33) 0%,rgba(21,126,43,.16) 40%,transparent 72%);
   filter:blur(25px);pointer-events:none;z-index:0;
   animation:didg-halo 7s ease-in-out infinite;
 }
 .pro-v2 .pro-product-stage .product-stage-platform{
   position:absolute;left:7%;width:88%;height:19%;bottom:0%;
-  background:radial-gradient(ellipse at 50% 36%,rgba(195,29,56,0.086),rgba(0,0,0,.16) 66%,transparent 78%);
-  border-radius:50%;border-top:3px solid rgba(255,60,91,0.83);
-  box-shadow:0 -5px 26px rgba(255,31,67,0.122),0 17px 20px rgba(0,0,0,.5),inset 0 8px 14px rgba(255,29,65,0.032);
+  background:radial-gradient(ellipse at 50% 36%,rgba(44,195,29,.27),rgba(0,0,0,.16) 66%,transparent 78%);
+  border-radius:50%;border-top:3px solid rgba(148,255,60,.83);
+  box-shadow:0 -5px 26px rgba(80,255,31,.34),0 17px 20px rgba(0,0,0,.5),inset 0 8px 14px rgba(110,255,29,.09);
   transform:perspective(400px) rotateX(52deg);z-index:1;
 }
 .pro-v2 .pro-product-stage .orbit{
   position:absolute;display:block;pointer-events:none;border-radius:50%;
-  border:2px solid rgba(255,81,109,0.6);width:105%;height:34%;left:-2%;top:48%;
-  box-shadow:0 0 11px rgba(255,51,84,0.169),inset 0 0 8px rgba(255,51,84,0.104);
+  border:2px solid rgba(137,255,81,.6);width:105%;height:34%;left:-2%;top:48%;
+  box-shadow:0 0 11px rgba(95,255,51,.47),inset 0 0 8px rgba(95,255,51,.29);
   transform:rotate(-17deg);z-index:2;
 }
 .pro-v2 .pro-product-stage .orbit-back{opacity:.45;top:42%;transform:rotate(-18deg) scale(.97);animation:didg-orbit-a 10s ease-in-out infinite}
 .pro-v2 .pro-product-stage .orbit-front{width:106%;left:-5%;top:53%;opacity:.55;transform:rotate(-21deg);border-right-color:transparent;border-top-color:transparent;animation:didg-orbit-b 12s ease-in-out infinite}
-.pro-v2 .pro-product-stage .product-particle{position:absolute;border-radius:50%;z-index:4;pointer-events:none;background:#ff7188;box-shadow:0 0 9px #ff355526;width:4px;height:4px;animation:didg-particle 6s ease-in-out infinite}
+.pro-v2 .pro-product-stage .product-particle{position:absolute;border-radius:50%;z-index:4;pointer-events:none;background:#baff71;box-shadow:0 0 9px #91ff35;width:4px;height:4px;animation:didg-particle 6s ease-in-out infinite}
 .pro-v2 .pro-product-stage .particle-a{top:19%;left:10%;animation-delay:-2s}
 .pro-v2 .pro-product-stage .particle-b{top:24%;left:88%;animation-delay:-4s;width:3px;height:3px}
 .pro-v2 .pro-product-stage .particle-c{top:76%;left:13%;animation-delay:-1s;width:3px;height:3px}
@@ -71,7 +71,7 @@
 @keyframes didg-orbit-b{0%,100%{opacity:.42;transform:rotate(-21deg)}50%{opacity:.72;transform:rotate(-17deg)}}
 @keyframes didg-particle{0%,100%{opacity:.22;transform:translate3d(0,5px,0)}50%{opacity:.95;transform:translate3d(9px,-9px,0)}}
 @keyframes didg-laptop-sweep{0%,20%{background-position:160% 0;opacity:0}45%{opacity:.8}65%,100%{background-position:-140% 0;opacity:0}}
-@keyframes didg-cta-breathe{0%,100%{box-shadow:0 0 22px #ff204413,inset 0 0 0 1px #ff8fa126}50%{box-shadow:0 0 33px #ff20441f,inset 0 0 0 1px #ff8fa126}}
+@keyframes didg-cta-breathe{0%,100%{box-shadow:0 0 22px #74ff2036,inset 0 0 0 1px #d8ff8f}50%{box-shadow:0 0 33px #74ff2055,inset 0 0 0 1px #d8ff8f}}
 @keyframes didg-cta-sweep{0%,45%{left:-65%;opacity:0}53%{opacity:.8}70%,100%{left:135%;opacity:0}}
 @media (max-width:1100px){
   .pro-v2 .pro-product-stage .product-float{filter:drop-shadow(0 8px 9px rgba(0,0,0,.5))}

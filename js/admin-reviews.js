@@ -1,5 +1,5 @@
 import {uiIcon} from './icons.js';
-import {esc} from './shared.js?v=jebha2';
+import {esc} from './shared.js?v=7';
 
 const names={pending:'قيد المراجعة',approved:'منشور',rejected:'مرفوض'};
 const showDate=raw=>{const d=new Date(raw);return Number.isFinite(d.valueOf())?d.toLocaleDateString('ar-MA',{day:'numeric',month:'short',year:'numeric'}):'—'};

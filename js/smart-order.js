@@ -1,6 +1,6 @@
-/* JEBHA STORE Smart Order: product-sensitive fields, no account passwords or database writes.
+/* DidgStore Smart Order: product-sensitive fields, no account passwords or database writes.
    Checkout details are kept in sessionStorage for the active tab only. */
-import {language} from './i18n.js?v=jebha2';
+import {language} from './i18n.js';
 import {uiIcon} from './icons.js';
 
 const en=()=>language()==='en';

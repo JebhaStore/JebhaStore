@@ -1,9 +1,9 @@
-// JEBHA STORE storefront localization: no remote translation service or secret keys.
+// DidgStore storefront localization: no remote translation service or secret keys.
 const STORAGE_KEY = 'didgstore-language-v1';
 const strings = {
   ar: {
-    'lang.switch':'اختيار اللغة', 'meta.title':'JEBHA STORE | متجرك الرقمي المتكامل',
-    'meta.description':'JEBHA STORE — كتالوج رقمي عصري مع طلب مباشر عبر واتساب.',
+    'lang.switch':'اختيار اللغة', 'meta.title':'DidgStore | متجرك الرقمي المتكامل',
+    'meta.description':'DidgStore — كتالوج رقمي عصري مع طلب مباشر عبر واتساب.',
     'nav.home':'الرئيسية','nav.homePlain':'الرئيسية','nav.products':'المنتجات','nav.offers':'العروض','nav.faq':'الأسئلة الشائعة','nav.contact':'تواصل معنا',
     'nav.search':'ابحث عن منتج...','nav.searchAria':'البحث عن منتج','nav.admin':'دخول الإدارة','nav.adminPlain':'دخول الإدارة','nav.menu':'القائمة',
     'hero.titleStart':'متجرك الرقمي','hero.titleEnd':'المتكامل',
@@ -37,7 +37,7 @@ const strings = {
     'faq.results':'أسئلة',
     'faq.empty':'ما لقيناش جواب بهاد الكلمة. جرّب كلمة أخرى أو تواصل معنا.',
     'faq.help':'باقي عندك شي سؤال؟',
-    'faq.helpDesc':'فريق JEBHA STORE يقدر يوضح ليك شروط المنتج قبل تأكيد الطلب.',
+    'faq.helpDesc':'فريق DidgStore يقدر يوضح ليك شروط المنتج قبل تأكيد الطلب.',
     'faq.helpAction':'سولنا على WhatsApp',
     'faq.q1':'كيفاش نقدر نطلب شي منتج؟',
     'faq.a1':'اختار المنتج والباقة والكمية، وعمّر المعلومات المطلوبة إذا بانَت ليك. من بعد اضغط «اطلب عبر WhatsApp» أو زيد المنتج للسلة، وراجع الطلب قبل الإرسال.',
@@ -62,13 +62,13 @@ const strings = {
     'faq.q11':'شنو المقصود بـ «مدى الحياة» فشي العروض؟',
     'faq.a11':'هاد التسمية كتخص العرض المعلن، وماشي ضمان بأن الخدمة الأصلية غادي تبقى متاحة للأبد. الاستمرار كيتأثر بنوع التفعيل وشروط مزود الخدمة؛ تأكد من التفاصيل والضمان قبل الشراء.',
     'faq.q12':'إلا وقع مشكل من بعد الشراء، شنو ندير؟',
-    'faq.a12':'تواصل مع JEBHA STORE عبر WhatsApp وذكر اسم المنتج ومعلومات الطلب والمشكل اللي وقع، بلا كلمات سر. غادي تتم مراجعة الحالة حسب شروط الخدمة والضمان اللي توافقتو عليها.',
+    'faq.a12':'تواصل مع DidgStore عبر WhatsApp وذكر اسم المنتج ومعلومات الطلب والمشكل اللي وقع، بلا كلمات سر. غادي تتم مراجعة الحالة حسب شروط الخدمة والضمان اللي توافقتو عليها.',
     'faq.q13':'واش يمكن نلغي الطلب أو نسترجع الفلوس؟',
     'faq.a13':'الإلغاء أو الاسترجاع كيعتمد على نوع المنتج وواش تم التفعيل أو التسليم، وعلى الشروط المتفق عليها. سَوّل على السياسة الخاصة بالمنتج قبل ما تخلّص.',
     'contact.title':'بغيتي تستفسر على شي منتج؟','contact.desc':'تواصل مع المتجر مباشرة عبر WhatsApp.',
     'contact.button':'تواصل عبر WhatsApp',
     'footer.desc':'كتالوج لعرض وطلب المنتجات الرقمية عبر WhatsApp.', 'footer.links':'الروابط',
-    'footer.help':'المساعدة','footer.brand':'JEBHA STORE','footer.country':'المغرب • MAD','footer.rights':'جميع الحقوق محفوظة.',
+    'footer.help':'المساعدة','footer.brand':'DidgStore','footer.country':'المغرب • MAD','footer.rights':'جميع الحقوق محفوظة.',
     'cart.title':'سلة الطلبات','cart.empty':'سلة الطلبات خاوية. زيد شي منتج من الكتالوج.',
     'cart.added':'تزاد المنتج لسلة الطلبات','cart.minus':'نقص الكمية','cart.plus':'زد الكمية',
     'cart.total':'المجموع التقريبي','cart.note':'بعض الأثمنة حسب الطلب؛ المجموع النهائي كيتم تأكيده عبر واتساب.',
@@ -76,15 +76,15 @@ const strings = {
     'common.close':'إغلاق','errors.noWhatsapp':'خاص تزيد رقم WhatsApp من إعدادات الإدارة قبل ما يخدم الطلب.',
     'errors.connection':'تعذر الاتصال بقاعدة البيانات. تأكد من إعدادات Supabase واتصال الإنترنت.',
     'errors.connectionToast':'كاين مشكل فالاتصال بقاعدة البيانات',
-    'wa.productHello':'السلام عليكم، بغيت نطلب من JEBHA STORE:', 'wa.product':'المنتج', 'wa.price':'الثمن', 'wa.duration':'المدة',
+    'wa.productHello':'السلام عليكم، بغيت نطلب من DidgStore:', 'wa.product':'المنتج', 'wa.price':'الثمن', 'wa.duration':'المدة',
     'wa.productFooter':'بغيت نعرف التوفر، طريقة الأداء والتسليم. شكراً.',
     'wa.cartFooter':'المرجو تأكيد التوفر والثمن وطريقة الأداء. شكراً.',
-    'wa.inquiry':'السلام عليكم، بغيت نستفسر على منتجات JEBHA STORE.',
-    'wa.contact':'السلام عليكم، بغيت نتواصل مع JEBHA STORE.'
+    'wa.inquiry':'السلام عليكم، بغيت نستفسر على منتجات DidgStore.',
+    'wa.contact':'السلام عليكم، بغيت نتواصل مع DidgStore.'
   },
   en: {
-    'lang.switch':'Choose language', 'meta.title':'JEBHA STORE | Your Digital Store',
-    'meta.description':'Discover digital products on JEBHA STORE and place orders through WhatsApp.',
+    'lang.switch':'Choose language', 'meta.title':'DidgStore | Your Digital Store',
+    'meta.description':'Discover digital products on DidgStore and place orders through WhatsApp.',
     'nav.home':'Home','nav.homePlain':'Home','nav.products':'Products','nav.offers':'Offers','nav.faq':'FAQs','nav.contact':'Contact us',
     'nav.search':'Search products...','nav.searchAria':'Search for a product','nav.admin':'Admin Login','nav.adminPlain':'Admin Login','nav.menu':'Menu',
     'hero.titleStart':'Your complete','hero.titleEnd':'digital store',
@@ -123,7 +123,7 @@ const strings = {
     'faq.results':'questions',
     'faq.empty':'No matching answer found. Try another search or contact us.',
     'faq.help':'Still have a question?',
-    'faq.helpDesc':'Contact JEBHA STORE to clarify the terms for your product before you place an order.',
+    'faq.helpDesc':'Contact DidgStore to clarify the terms for your product before you place an order.',
     'faq.helpAction':'Ask us on WhatsApp',
     'faq.q1':'How do I order a product?',
     'faq.a1':'Choose the product, package and quantity, and fill in any required details. Then select “Order on WhatsApp” or add it to your cart and review the order.',
@@ -148,13 +148,13 @@ const strings = {
     'faq.q11':'What does “Lifetime” mean on an offer?',
     'faq.a11':'It describes the advertised offer, not an unconditional promise of permanent access. Continued use depends on the activation type and provider terms. Confirm the details and warranty before buying.',
     'faq.q12':'What should I do if something goes wrong after purchase?',
-    'faq.a12':'Contact JEBHA STORE on WhatsApp with your product name, order details and a description of the issue—never a password. The issue will be reviewed under the agreed service and warranty terms.',
+    'faq.a12':'Contact DidgStore on WhatsApp with your product name, order details and a description of the issue—never a password. The issue will be reviewed under the agreed service and warranty terms.',
     'faq.q13':'Can I cancel an order or request a refund?',
     'faq.a13':'Cancellation or refunds depend on the product, whether it has been activated or delivered, and the agreed terms. Ask about the policy for your product before payment.',
     'contact.title':'Need help choosing a product?','contact.desc':'Contact the store directly on WhatsApp.',
     'contact.button':'Contact us on WhatsApp',
     'footer.desc':'A catalog for browsing and ordering digital products through WhatsApp.',
-    'footer.links':'Quick links','footer.help':'Help','footer.brand':'JEBHA STORE','footer.country':'Morocco • MAD','footer.rights':'All rights reserved.',
+    'footer.links':'Quick links','footer.help':'Help','footer.brand':'DidgStore','footer.country':'Morocco • MAD','footer.rights':'All rights reserved.',
     'cart.title':'Your cart','cart.empty':'Your cart is empty. Add products from the catalog.',
     'cart.added':'Added to your cart','cart.minus':'Decrease quantity','cart.plus':'Increase quantity',
     'cart.total':'Estimated total','cart.note':'Some prices require confirmation; final totals are confirmed via WhatsApp.',
@@ -162,12 +162,12 @@ const strings = {
     'common.close':'Close','errors.noWhatsapp':'The store WhatsApp number has not been configured yet.',
     'errors.connection':'Unable to connect to the database. Check Supabase settings and your internet connection.',
     'errors.connectionToast':'There was a problem connecting to the database.',
-    'wa.productHello':'Hello, I would like to order from JEBHA STORE:',
+    'wa.productHello':'Hello, I would like to order from DidgStore:',
     'wa.product':'Product','wa.price':'Price','wa.duration':'Duration',
     'wa.productFooter':'Please confirm availability, payment options and delivery. Thank you.',
     'wa.cartFooter':'Please confirm availability, prices and payment options. Thank you.',
-    'wa.inquiry':'Hello, I have a question about JEBHA STORE products.',
-    'wa.contact':'Hello, I would like to contact JEBHA STORE.'
+    'wa.inquiry':'Hello, I have a question about DidgStore products.',
+    'wa.contact':'Hello, I would like to contact DidgStore.'
   }
 };
 let activeLanguage='ar';

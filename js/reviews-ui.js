@@ -1,7 +1,7 @@
-import {language} from './i18n.js?v=jebha2';
+import {language} from './i18n.js';
 import {uiIcon} from './icons.js';
-import {getPublishedReviews,submitCustomerReview,isLive} from './db.js?v=jebha2';
-import {esc} from './shared.js?v=jebha2';
+import {getPublishedReviews,submitCustomerReview,isLive} from './db.js?v=reviews3';
+import {esc} from './shared.js?v=7';
 
 const copy={
  ar:{
@@ -10,7 +10,7 @@ const copy={
  published:'التقييمات المنشورة',empty:'ما كاين حتى تقييم منشور دابا. كون أول واحد يشارك تجربتو!',
  loading:'جاري تحميل التقييمات...',unavailable:'تعذر تحميل التقييمات دابا. تقدر تعاود من بعد.',
  average:'متوسط التقييمات المعروضة',count:'تقييم منشور',
- form:'شارك تجربتك مع JEBHA STORE',note:'رأيك كيعاون الزبناء الآخرين. التقييم كيخضع للمراجعة قبل النشر.',
+ form:'شارك تجربتك مع DidgStore',note:'رأيك كيعاون الزبناء الآخرين. التقييم كيخضع للمراجعة قبل النشر.',
  name:'الاسم اللي غادي يبان',namePh:'الاسم ديالك',stars:'التقييم ديالك',
  starsHelp:'اختار من نجمة حتى 5 نجوم.',product:'المنتج (اختياري)',general:'تقييم عام للمتجر',
  comment:'التعليق',commentPh:'حكي لينا على تجربتك بصدق...',min:'كتب التعليق بالطول اللي بغيتي',
@@ -33,7 +33,7 @@ const copy={
  published:'Published reviews',empty:'No reviews have been published yet. Be the first to share your experience!',
  loading:'Loading customer reviews...',unavailable:'Reviews are temporarily unavailable. Please try again later.',
  average:'Average of displayed reviews',count:'published reviews',
- form:'Share your JEBHA STORE experience',note:'Your feedback helps other customers. Reviews are moderated before publication.',
+ form:'Share your DidgStore experience',note:'Your feedback helps other customers. Reviews are moderated before publication.',
  name:'Display name',namePh:'Your name',stars:'Your rating',
  starsHelp:'Select 1 to 5 stars.',product:'Product (optional)',general:'General store review',
  comment:'Your review',commentPh:'Describe your real experience...',min:'Write as much as you like',
