@@ -1,50 +1,50 @@
 /* DidgStore Smart Order — same neon/black identity, responsive and accessible */
 .didg-product-smart-order{margin:4px 0 18px}
 .didg-smart-form{
-  padding:19px;border:1px solid rgba(194,84,102,.44);border-radius:17px;
-  background:linear-gradient(150deg,#1f0b0e,#110709);
-  box-shadow:inset 0 1px 0 rgba(255,211,218,.04);
+  padding:19px;border:1px solid rgba(194,84,102,0.141);border-radius:17px;
+  background:linear-gradient(150deg,#131313,#0b0b0b);
+  box-shadow:inset 0 1px 0 rgba(255,211,218,0.014);
   min-width:0;
 }
 .didg-smart-form-head{
   display:flex;align-items:center;gap:10px;
-  margin-bottom:15px;color:#ffe5e9;font-size:16px;font-weight:900;
+  margin-bottom:15px;color:#f1f1f1;font-size:16px;font-weight:900;
 }
 .didg-smart-check{
   width:36px;height:36px;border-radius:11px;flex:0 0 36px;
-  display:grid;place-items:center;background:#39171c;
-  color:#fe4a67;border:1px solid #7c3d47;
+  display:grid;place-items:center;background:#242424;
+  color:#fe576c;border:1px solid #414141;
 }
 .didg-smart-check .didg-ui-icon{width:20px;height:20px}
 .didg-smart-fields{display:grid;gap:13px;min-width:0}
 .didg-smart-field{
   display:flex;flex-direction:column;gap:7px;min-width:0;
-  color:#f5e0e3;font-size:13px;font-weight:760;
+  color:#ededed;font-size:13px;font-weight:760;
 }
 .didg-smart-field-label{display:inline-flex;align-items:center;gap:5px;line-height:1.5}
-.didg-smart-required{color:#ff415f;font-size:16px;line-height:1}
+.didg-smart-required{color:#ff576c;font-size:16px;line-height:1}
 .didg-smart-field input,.didg-smart-field select,.didg-smart-field textarea{
   display:block;box-sizing:border-box;width:100%;min-width:0;min-height:46px;
-  border-radius:11px;border:1px solid #673840;background:#120608;
+  border-radius:11px;border:1px solid #414141;background:#0a0a0a;
   outline:none;padding:12px 13px;font-family:inherit;font-size:14px;font-weight:500;
-  color:#fff0f2;direction:auto;transition:border-color .18s,box-shadow .18s;
+  color:#f7f7f7;direction:auto;transition:border-color .18s,box-shadow .18s;
 }
 .didg-smart-field textarea{resize:vertical;min-height:68px;line-height:1.7}
-.didg-smart-field input::placeholder,.didg-smart-field textarea::placeholder{color:#9b7e83}
+.didg-smart-field input::placeholder,.didg-smart-field textarea::placeholder{color:#b8b8b8}
 .didg-smart-field input:focus,.didg-smart-field select:focus,.didg-smart-field textarea:focus{
-  border-color:#fa4a66;box-shadow:0 0 0 3px rgba(255,62,93,.13);
+  border-color:#fa4a66;box-shadow:0 0 0 3px rgba(255,62,93,0.047);
 }
-.didg-smart-field [aria-invalid="true"]{border-color:#ff746e!important;box-shadow:0 0 0 2px rgba(255,100,100,.15)}
-.didg-smart-field select option{background:#20090d;color:#ffdee3}
-.didg-smart-hint{font-size:11px;font-weight:500;color:#cba8ae;line-height:1.7}
+.didg-smart-field [aria-invalid="true"]{border-color:#ff746e!important;box-shadow:0 0 0 2px rgba(255,100,100,0.054)}
+.didg-smart-field select option{background:#121212;color:#eeeeee}
+.didg-smart-hint{font-size:11px;font-weight:500;color:#c8c8c8;line-height:1.7}
 .didg-smart-privacy{
-  margin:15px 0 0;padding-top:11px;border-top:1px solid rgba(198,105,120,.15);
-  color:#c2a5aa;font-size:11px;line-height:1.8;
+  margin:15px 0 0;padding-top:11px;border-top:1px solid rgba(65,65,65,0.15);
+  color:#c4c4c4;font-size:11px;line-height:1.8;
 }
 .didg-cart-smart-wrap{grid-column:1/-1;min-width:0;width:100%}
 #cartModal .didg-cart-smart-wrap .didg-smart-form{
-  padding:13px;margin-top:4px;border-radius:12px;border-color:#5e3138;
-  background:#17070a;
+  padding:13px;margin-top:4px;border-radius:12px;border-color:#414141;
+  background:#0d0d0d;
 }
 #cartModal .didg-cart-smart-wrap .didg-smart-form-head{
   font-size:13px;margin-bottom:11px;

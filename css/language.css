@@ -1,20 +1,20 @@
 /* DidgStore storefront AR/EN switch – keeps the original neon design. */
 .pro-v2 .language-switch{
   display:inline-flex;align-items:center;gap:3px;direction:ltr;flex:0 0 auto;
-  padding:3px;background:linear-gradient(180deg,#261014,#110608);
-  border:1px solid #743d46;border-radius:99px;
-  box-shadow:0 0 16px #ff385814;
+  padding:3px;background:linear-gradient(180deg,#181818,#0a0a0a);
+  border:1px solid #414141;border-radius:99px;
+  box-shadow:0 0 16px #ff385807;
 }
 .pro-v2 .lang-option{
-  cursor:pointer;border:0;border-radius:99px;background:transparent;color:#c8afb3;
+  cursor:pointer;border:0;border-radius:99px;background:transparent;color:#cacaca;
   font:800 11px/1 'Inter',Arial,sans-serif;letter-spacing:.6px;
   min-width:37px;min-height:29px;padding:7px 9px;transition:background .2s,color .2s,box-shadow .2s;
 }
-.pro-v2 .lang-option:hover{color:#fff;background:#54242c}
+.pro-v2 .lang-option:hover{color:#fff;background:#363636}
 .pro-v2 .lang-option.selected{
-  background:#ff143a;color:#100406;box-shadow:0 0 14px #fc3e5c55;
+  background:#ff143a;color:#100406;box-shadow:0 0 14px #fc3e5c1f;
 }
-.pro-v2 .lang-option:focus-visible{outline:2px solid #ffafbc;outline-offset:3px}
+.pro-v2 .lang-option:focus-visible{outline:2px solid #414141;outline-offset:3px}
 /* Arabic and English keep the same graphic positions; text flows naturally. */
 html[dir="ltr"] .pro-v2 .main-nav,
 html[dir="ltr"] .pro-v2 .nav-actions,

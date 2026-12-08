@@ -17,7 +17,7 @@ body.pro-v2 .site-header .brand-mark img {
   max-width: none !important; object-fit: contain !important;
   object-position: center !important; mix-blend-mode: normal !important;
   transform: none !important; animation: none !important;
-  filter: drop-shadow(0 0 3px rgba(255,71,100,.13)) !important;
+  filter:drop-shadow(0 0 3px rgba(255,71,100,0.047)) !important;
 }
 body .site-header .brand-text {
   flex: 0 0 auto !important; white-space: nowrap !important;
