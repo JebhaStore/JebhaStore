@@ -1,15 +1,15 @@
 import {uiIcon,hydrateIcons} from './icons.js';
 import {smartFormHtml,readSmartInputs,validateSmartInfo,smartInfoLines} from './smart-order.js?v=1';
-import {CONFIG} from './config.js';
-import {initDb,getProducts,getCategories,getSettings} from './db.js';
-import {language,initLanguage,t} from './i18n.js';
+import {CONFIG} from './config.js?v=jebha1';
+import {initDb,getProducts,getCategories,getSettings} from './db.js?v=jebha1';
+import {language,initLanguage,t} from './i18n.js?v=jebha1';
 import {esc,visualOf,artStyle,artHTML,productImageHTML,initModals,toast,cleanPhone,whatsappUrl} from './shared.js?v=8';
 import {createCart,hasVariants,variantsOf,isServiceProduct,priceOf,oldPriceOf,priceText,money,monthLabel,nameOf,productPageUrl} from './shop-cart.js?v=15';
 const $=id=>document.getElementById(id);
 let products=[],categories=[],settings={},current=null,selectedMonths=null,selectedKind=null,qty=1;
 const cartWidget=createCart({getProducts:()=>products,getSettings:()=>settings});
 const local={
-  ar:{back:'← المنتجات',home:'الرئيسية',products:'المنتجات',loading:'جاري تحميل تفاصيل المنتج...',notFound:'هاد المنتج ما بقاش متوفر. رجع للمتجر وشوف المنتجات الأخرى.',failed:'ما قدرناش نحمّلو تفاصيل المنتج. راجع الاتصال أو إعدادات Supabase.',duration:'اختار مدة الاشتراك',hint:'اختار المدة باش يبان الثمن ديالها',quantity:'اختار الكمية',add:'أضف للسلة',directWhatsApp:'اطلب مباشرة عبر واتساب',description:'وصف المنتج',descriptionLabel:'تفاصيل المنتج',full:'عرض الوصف الكامل',less:'إخفاء الوصف الكامل',total:'المجموع التقريبي',related:'منتجات مشابهة',browse:'جميع المنتجات ←',footer:'العودة للمتجر',note:'يمكنك إضافة المنتج إلى السلة ومراجعة الطلب قبل تأكيده. تأكد من التوفر والثمن النهائي قبل الأداء.',ask:'اسأل عن الثمن',offers:'عرض خاص من DidgStore',productBrand:'منتج من DidgStore',discount:'خصم'},
+  ar:{back:'← المنتجات',home:'الرئيسية',products:'المنتجات',loading:'جاري تحميل تفاصيل المنتج...',notFound:'هاد المنتج ما بقاش متوفر. رجع للمتجر وشوف المنتجات الأخرى.',failed:'ما قدرناش نحمّلو تفاصيل المنتج. راجع الاتصال أو إعدادات Supabase.',duration:'اختار مدة الاشتراك',hint:'اختار المدة باش يبان الثمن ديالها',quantity:'اختار الكمية',add:'أضف للسلة',directWhatsApp:'اطلب مباشرة عبر واتساب',description:'وصف المنتج',descriptionLabel:'تفاصيل المنتج',full:'عرض الوصف الكامل',less:'إخفاء الوصف الكامل',total:'المجموع التقريبي',related:'منتجات مشابهة',browse:'جميع المنتجات ←',footer:'العودة للمتجر',note:'يمكنك إضافة المنتج إلى السلة ومراجعة الطلب قبل تأكيده. تأكد من التوفر والثمن النهائي قبل الأداء.',ask:'اسأل عن الثمن',offers:'عرض خاص من JEBHA STORE',productBrand:'منتج من JEBHA STORE',discount:'خصم'},
   en:{back:'← Products',home:'Home',products:'Products',loading:'Loading product details...',notFound:'This product is not currently available. Browse other products.',failed:'Unable to load product details. Check your connection or Supabase configuration.',duration:'Choose subscription duration',hint:'Select a duration to see its price',quantity:'Choose quantity',add:'Add to cart',directWhatsApp:'Order directly on WhatsApp',description:'Product description',descriptionLabel:'Product Description',full:'View Full Product Description',less:'Hide Full Product Description',total:'Estimated total',related:'Related products',browse:'All products →',footer:'Back to store',note:'Add this product to your cart and review your order before confirming. Confirm availability and final pricing before payment.',ask:'Ask for price',offers:'DIDGSTORE SPECIAL OFFER',productBrand:'DIDGSTORE PRODUCT',discount:'off'}
 };
 const txt=key=>local[language()][key];
@@ -125,7 +125,7 @@ function render(){
   $('breadcrumbs').innerHTML=`<a href="./index.html">${esc(txt('home'))}</a> / <span>${esc(txt('products'))}</span>`;
   $('cartHeading').textContent=t('cart.title');$('footerBrowse').textContent=txt('footer');$('year').textContent=new Date().getFullYear();
   if(!current)return;
-  document.title=`${nameOf(current)} | DidgStore`;
+  document.title=`${nameOf(current)} | JEBHA STORE`;
   $('productState').hidden=true;$('detailShell').hidden=false;$('longSection').hidden=false;
   $('detailCategory').textContent=categoryName(current);$('imageCategory').textContent=categoryName(current);
   $('detailName').textContent=nameOf(current);$('detailShort').textContent='';

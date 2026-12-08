@@ -1,8 +1,8 @@
 {
   "id": "./admin.html",
-  "name": "DidgStore — لوحة التحكم",
-  "short_name": "DidgStore Admin",
-  "description": "لوحة الإدارة الخاصة بمتجر DidgStore.",
+  "name": "JEBHA STORE — لوحة التحكم",
+  "short_name": "JEBHA STORE Admin",
+  "description": "لوحة الإدارة الخاصة بمتجر JEBHA STORE.",
   "lang": "ar",
   "dir": "rtl",
   "start_url": "./admin.html",
@@ -11,8 +11,8 @@
   "display_override": [
     "standalone"
   ],
-  "background_color": "#06120b",
-  "theme_color": "#07150d",
+  "background_color": "#120608",
+  "theme_color": "#150709",
   "orientation": "any",
   "icons": [
     {

@@ -1,4 +1,4 @@
-import {CONFIG} from './config.js';
+import {CONFIG} from './config.js?v=jebha1';
 const seedCategories=[
  {slug:'all',name_ar:'جميع المنتجات',name_en:'ALL PRODUCTS',icon:'▦',sort_order:0},
  {slug:'subscriptions',name_ar:'الاشتراكات',name_en:'SUBSCRIPTIONS',icon:'◉',sort_order:1},
@@ -18,7 +18,7 @@ const seedProducts=[
  {id:'demo-netflix',name_ar:'Netflix',name_en:'Netflix',category_id:'subscriptions',price:0,old_price:null,duration:'حسب العرض',short_description:'استفسر عن الاشتراكات الرقمية المتاحة.',description:'تأكد من التوفر وحقوق إعادة البيع وشروط المزود قبل الطلب.',visual:'netflix',image_url:'',featured:false,is_active:true,sort_order:7},
  {id:'demo-social',name_ar:'خدمات السوشيال ميديا',name_en:'Social Services',category_id:'social',price:0,old_price:null,duration:'حسب الخدمة',short_description:'استفسر عن خدمات التسويق الرقمي المتاحة.',description:'الخدمات تخضع لقواعد المنصات. لا يمكن ضمان نتائج الوصول أو التفاعل.',visual:'social',image_url:'',featured:false,is_active:true,sort_order:8}
 ];
-const seedSettings={id:1,store_name:'DidgStore',hero_description:'اشتراكات رقمية • مفاتيح ألعاب • أدوات إبداعية • والمزيد...',whatsapp:CONFIG.fallbackWhatsApp||''};
+const seedSettings={id:1,store_name:'JEBHA STORE',hero_description:'اشتراكات رقمية • مفاتيح ألعاب • أدوات إبداعية • والمزيد...',whatsapp:CONFIG.fallbackWhatsApp||''};
 const STORE='didgstore-demo-v1-';
 const localGet=(key,fallback)=>{try{const v=localStorage.getItem(STORE+key);return v?JSON.parse(v):structuredClone(fallback)}catch{return structuredClone(fallback)}};
 const localSet=(key,value)=>localStorage.setItem(STORE+key,JSON.stringify(value));
